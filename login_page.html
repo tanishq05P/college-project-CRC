@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login-Online Bookstore</title>
+    <style>
+        body{
+            font-family:Arial,sans-serif;
+            margin:0;
+            padding:0;
+        }
+        #header{
+            background-color:burlywood;
+            text-align:center;
+            padding:10px;
+        }
+        #menu{
+            background-color: cornflowerblue;
+            float:left;
+            width:20%;
+            padding:20px;
+        }
+        #Content{
+            float:left;
+            width:80%;
+            padding:20px;
+        }
+        #footer{
+            clear: both;
+            background-color: darksalmon;
+            text-align:center;
+            padding: 10px;
+        }
+        #login-form{
+            margin: 20px;
+            padding: 20px;
+            background-color: cadetblue;
+            border:1px solid #ddd;
+            border-radius: 5px;
+        }
+        #login-form label{
+            display:block;
+            margin-bottom: 10px;
+        }
+        #login-form input[type="text"],
+        #login-form input[type="password"]
+
+        {
+            width:100%;
+            padding:10px;
+            margin-bottom:10px;
+            border:1px solid #ccc;
+            border-radius: 3px;
+        }
+        #login-form input[type="submit"],
+        #login-form input[type="reset"]
+        {
+            background-color: #333;color:#fff;
+            padding:10px 20px;
+            border:none;
+            border-radius:3px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="header">
+        <h1> Online Bookstore</h1>
+        <p>Logo</p>
+    </div>
+    <div id="menu">
+        <h2>Web Site Name</h2>
+        <ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Login</a></li>
+<li><a href="#">Registration</a></li>
+<li><a href="#">Catalogue</a></li>
+<li><a href="#">Cart</a></li>
+        </ul>
+        <h2>Categories</h2>
+        <ul>
+            <li><a href="#">CSE</a></li>
+            <li><a href="#">ECE</a></li>
+            <li><a href="#">EEE</a></li>
+            <li><a href="#">CIVIL</a></li>
+        </ul>
+    </div>
+    <div id="Content">
+        <h2>Login Page</h2>
+        <div id="login-form">
+            <form action="#"method="post>
+            <label for="username>User Name:</label>
+            <input type="text" id="username" name="username" required>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <input type="Submit"value="Submit">
+<input type="reset" value="Reset">
+  </form>
+        </div>
+    </div>
+    <div id="footer">
+        &copy;2025 Online Bookstore
+    </div>
+</body>
+</html>
